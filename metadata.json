@@ -1,0 +1,6 @@
+{
+  "name": "Advocacia Santos",
+  "description": "Site institucional moderno, elegante e sofisticado para o escritório Advocacia Santos, com foco na captação e conversão de clientes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
